@@ -1,22 +1,16 @@
-# Agent Dispatch — Releases & Support
+# Agent Activity Monitor — Releases
 
-Official release downloads, Sparkle auto-update feed (`appcast.xml`), and public issue tracker for **Agent Dispatch** (macOS) by **Logic Phase LLC**.
+Official signed and Apple-notarized macOS releases for **Agent Activity Monitor** (Apple Silicon · `macOS 14.0+`).
 
-## Requirements
-- **macOS 14.0 (Sonoma) or later** (native Liquid Glass UI on macOS 26/27)
-- **Apple Silicon (`arm64`)**
+## Install
 
-## Installation
-
-### Direct Download
-Download the latest notarized `AgentDispatch-<version>-arm64.dmg` from [Releases](https://github.com/logicphaseco/agent-dispatch-releases/releases/latest), open it, and drag **AgentDispatch.app** to **Applications**.
-
-### Homebrew Cask
-```zsh
-brew install --cask logicphaseco/tap/agent-dispatch
+### Homebrew (Recommended)
+```sh
+brew install --cask logicphaseco/tap/agent-activity-monitor
 ```
 
-## Licensing & Support
-- Live **Agent Sessions** (`⌘1`), **Mini Dispatch** (`⇧⌘A`), **Menu Bar**, **Locate Host**, **Safe Stop**, and **Privacy Mode** are **free forever**.
-- Every install includes a **14-day Pro trial** (no credit card required) unlocking **Projects & Work History**, **Mini Projects**, **Process Security Audit & Alerts**, and **1-Click Batch Dormant Cleanup**.
-- Manage your license or device activations in the [Polar Customer Portal](https://polar.sh/logic-phase/portal).
+### Direct Download
+Download the latest **`AgentActivityMonitor-<version>-arm64.dmg`** from [Releases](https://github.com/logicphaseco/agent-activity-monitor-releases/releases/latest) and drag **Agent Activity Monitor** into `/Applications`.
+
+## Code Signing & Verification
+Every build is signed with **Developer ID Application: Logic Phase LLC (`4KLCFW9363`)**, notarized by Apple, and auto-updated via **Sparkle 2** EdDSA signatures.
