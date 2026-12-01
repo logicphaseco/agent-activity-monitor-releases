@@ -2,11 +2,16 @@
 
 Official signed and Apple-notarized macOS releases for **Agent Activity Monitor** (Apple Silicon · `macOS 14.0+`).
 
-## Install
+## Install & Upgrade
 
-### Homebrew (Recommended)
+### Install via Homebrew (Recommended)
 ```sh
 brew install --cask logicphaseco/tap/agent-activity-monitor
+```
+
+### Upgrading via Homebrew
+```sh
+brew update && brew upgrade --cask logicphaseco/tap/agent-activity-monitor
 ```
 
 ### Direct Download
